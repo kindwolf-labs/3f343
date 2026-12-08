@@ -6,7 +6,7 @@ A verified public catalog of browser games built with AI. Every listed demo link
 - Fable 5.2 collection: [3f343.com/en/games/fable-52-playable](https://3f343.com/en/games/fable-52-playable/)
 - [简体中文说明](README.zh-CN.md)
 
-**1,346** games in the catalog as of 2026-12-05 (Asia/Shanghai), **766** with a reachable demo. The list below is a shareable starting set; the full catalog lives on the site.
+**1,348** games in the catalog as of 2026-12-08 (Asia/Shanghai), **768** with a reachable demo. The list below is a shareable starting set; the full catalog lives on the site.
 
 ## Try these first
 
