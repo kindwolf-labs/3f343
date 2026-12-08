@@ -1,30 +1,57 @@
-# 3F343 — AI / vibe-coded game radar
+# 3F343 — AI-built games you can actually open and play
 
-Public bilingual catalog of **browser-playable** AI-built / vibe-coded games (source linked when available; license preferred).
+A verified public catalog of browser games built with AI. Every listed demo link was checked; creators and sources are credited. This is not a playtest of every game, and it is not a commercial store.
 
-- Site (EN): https://3f343.com/en/
-- Site (ZH): https://3f343.com/zh/
-- Soft write-up: https://gist.github.com/kindwolf-labs/b5b78ee070af6c61d7eb1c11902ec656
+- Website: [3f343.com/en](https://3f343.com/en/) · [中文](https://3f343.com/zh/)
+- Fable 5.2 collection: [3f343.com/en/games/fable-52-playable](https://3f343.com/en/games/fable-52-playable/)
+- [简体中文说明](README.zh-CN.md)
 
-## Why
-Lots of “AI game” pages don’t play. 3F343 only admits entries you can open in a browser. Formal catalog size: **1246** (2026-10-31 Asia/Shanghai). Homepage shows a review log even when a cycle admits 0.
+**1,346** games in the catalog as of 2026-12-05 (Asia/Shanghai), **766** with a reachable demo. The list below is a shareable starting set; the full catalog lives on the site.
 
-## Recent verified picks
-- [Lantern Sums](https://3f343.com/en/games/lantern-sums-1245/)
-- [Sim Shire](https://3f343.com/en/games/sim-shire-1244/)
-- [ChompChomp.io](https://3f343.com/en/games/chompchomp-io-1246/)
+## Try these first
 
-## Detail pages
-New listings should be rendered with `renderDetailPage()` in `site/detail-page.cjs` (en and zh). That head matches the rich pattern already live on pages such as `/en/games/outpace-346/`: meta description, hreflang, absolute Open Graph URL and image, VideoGame JSON-LD, and Vercel Web Analytics. Copy comes from the catalog description or the sentence already on the page. Feature-tag lines (`玩法：` / `技术：`) and “no description” placeholders stay out of the meta description.
+- **[Pulp Panic](https://pulp-panic.fly.dev/)** — swipe to slice fruit, chain combos, and dodge bombs. [Details](https://3f343.com/en/games/pulp-panic-1320/) · [Source](https://github.com/buildatscale-tv/pulp-panic)
+- **[Mirage](https://mirage.jaybulb.com)** — a desert platformer, from Dry Creek to the Dust King, meant for one short sitting. [Details](https://3f343.com/en/games/mirage-1301/) · [Source](https://github.com/nulljosh/mirage)
+- **[Topkapı Gecesi](https://furkiozknn.github.io/topkapi-gecesi/)** — slip past guards, snuff lanterns, and return the diamond before dawn. [Details](https://3f343.com/en/games/topkapi-gecesi-1252/) · [Source](https://github.com/Furkiozknn/topkapi-gecesi)
+- **[Vaquitas de Bloque](https://vaquitas-de-bloque.vercel.app/)** — fill three holograms with the right hide and bring three cows to life. [Details](https://3f343.com/en/games/vaquitas-de-bloque-1321/) · [Source](https://github.com/ivolivares/vaquitas-de-bloque)
+- **[The Last Rune](https://mandalorian007.github.io/last-rune/)** — set runes so a captured bolt charges dead machines. Needs raw WebGPU. [Details](https://3f343.com/en/games/the-last-rune-1308/) · [Source](https://github.com/Mandalorian007/last-rune)
+- **[Sightline](https://sightline-brown.vercel.app/)** — walk a valley where the guards can see and hear you. An early, intentionally wireframe build. [Details](https://3f343.com/en/games/sightline-1317/) · [Source](https://github.com/willgibs/sightline)
 
-Backfill an existing static tree without rewriting `robots.txt` or `sitemap.xml`:
+## Recently playable
 
-```bash
-node scripts/render-game-detail.cjs --catalog catalog.json --patch-root out
-node scripts/render-game-detail.cjs --catalog catalog.json --slug gitche-gumee-1299 --locale en
-```
+Added to the official catalog in early December 2026:
 
-Current production HTML is packed into `pages.json.gz` and deployed on the Vercel project `3f343-home-refresh` (`src/build.cjs` only unpacks that archive). `3f343.com` serves that bundle. Merging this repo does not rewrite pages already deployed. The next ingest needs a full detail-page regen with this renderer, then the usual deploy. Leave `robots.txt` and `sitemap.xml` as they are.
+- **[Templo do Véu](https://viktorkav.com.br/apoio/templo-do-veu/)** — a browser souls-like. [Details](https://3f343.com/en/games/templo-do-veu-1346/) · [Source](https://github.com/viktorkav/templo-do-veu) · [Controls guide](https://3f343.com/en/games/templo-do-veu-guardian-combat-guide/)
+- **[FAULTLINE — Ride the Echo](https://petergpt.github.io/codex-usage-game/)** — a one-minute arcade game. [Details](https://3f343.com/en/games/faultline-ride-the-echo-1345/) · [Source](https://github.com/petergpt/codex-usage-game)
+- **[Hollow Crown](https://rehan-remade.github.io/hollow-crown/)** — a MapleStory-inspired pixel RPG. [Details](https://3f343.com/en/games/hollow-crown-1344/) · [Source](https://github.com/rehan-remade/hollow-crown)
+- **[Demolition Derby](https://drcollect.github.io/demolition-derby/)** — a browser demolition derby. [Details](https://3f343.com/en/games/demolition-derby-1343/) · [Source](https://github.com/drcollect/demolition-derby)
+- **[Boom Brigade](https://boom-brigade.vercel.app/)** — a 2D run-and-gun in one HTML5 Canvas file. [Details](https://3f343.com/en/games/boom-brigade-1342/) · [Source](https://github.com/abg5f/boom-brigade)
+- **[Night Drop](https://gipppp121.github.io/buzzdrop/)** — a 3D courier game in one HTML file. [Details](https://3f343.com/en/games/night-drop-1341/) · [Source](https://github.com/Gipppp121/buzzdrop)
+- **[Colonia](https://er2oneousbit.github.io/Colonia/)** — a browser city builder in the spirit of Caesar III, per the project's README. [Details](https://3f343.com/en/games/colonia-1340/) · [Source](https://github.com/Er2oneousbit/Colonia)
+- **[Dustlight](https://gamesbyai.github.io/dustlight/)** — a small browser game drawn, according to the project README, with about 1.7 million Gaussian splats. [Details](https://3f343.com/en/games/dustlight-1339/) · [Source](https://github.com/gamesbyai/dustlight)
 
-## Feedback welcome
-Better discovery sources, missed playable titles, or pushback on verification criteria — open an issue here or reply on the gist.
+## Claude Fable 5.2
+
+Games already verified into the 3F343 catalog with first-party Fable 5.2 credit and a project licence. This is not a mirror of the community [Fable List](https://fablelist.000ooo.ooo/). Full collection: [fable-52-playable](https://3f343.com/en/games/fable-52-playable/).
+
+- [Templo do Véu](https://3f343.com/en/games/templo-do-veu-1346/) — [Play](https://viktorkav.com.br/apoio/templo-do-veu/) · [Source](https://github.com/viktorkav/templo-do-veu)
+- [KICKOFF](https://3f343.com/en/games/kickoff-1337/) — [Play](https://patch.gg/play/blendi/kickoff)
+- [Lumenwake](https://3f343.com/en/games/lumenwake-1335/) — [Play](https://kevintngo.github.io/lumenwake/)
+- [Maple Run](https://3f343.com/en/games/maple-run-1334/) — [Play](https://maple-run-fable.vercel.app/)
+- [Red Clay Chase](https://3f343.com/en/games/red-clay-chase-1333/) — [Play](https://noclipepe.com/chase/)
+- [Uno com Escada](https://3f343.com/en/games/uno-com-escada-1332/) — [three-version guide](https://3f343.com/en/games/uno-com-escada-three-versions-guide/)
+- [Boring Game](https://3f343.com/en/games/boring-game-1329/)
+- [Solar](https://3f343.com/en/games/solar-1327/) — [Play](https://patch.gg/play/blendi/solar)
+- [Dustfall](https://3f343.com/en/games/dustfall-1326/)
+- [The County](https://3f343.com/en/games/the-county-1325/)
+- [Spud Smash](https://3f343.com/en/games/spud-smash-1324/) — [Play](https://fowllabs.com/fable-5-2/spud-smash/)
+- [Saltline](https://3f343.com/en/games/saltline-1323/) — [Play](https://realcodebear.github.io/saltline-fable-5.2/) · [Source](https://github.com/realcodebear/saltline-fable-5.2)
+- [BLAMELESS](https://3f343.com/en/games/blameless-1322/) — [Source](https://github.com/Petyok/blameless) (no hosted demo listed here)
+- [Vaquitas de Bloque](https://3f343.com/en/games/vaquitas-de-bloque-1321/) — [Play](https://vaquitas-de-bloque.vercel.app/) · [Source](https://github.com/ivolivares/vaquitas-de-bloque)
+- [SUBLEVEL 07](https://3f343.com/en/games/sublevel-07-1318/) — [Play](https://wquguru.github.io/fable52-fps-repro/demos/04-fps/) · [Source](https://github.com/wquguru/fable52-fps-repro)
+
+## How entries get in
+
+3F343 admits a game when a first-party source, a project licence, model credit, and a hosted demo or official screenshots can be checked. A reachable demo URL is not a completed playtest. The site and this README do not invent ratings, “always free,” or device guarantees.
+
+Browse everything: [https://3f343.com/en/](https://3f343.com/en/). Suggestions and corrections: open an [issue](https://github.com/kindwolf-labs/3f343/issues).
