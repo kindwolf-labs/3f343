@@ -6,7 +6,7 @@ A verified public catalog of browser games built with AI. Every listed demo link
 - Fable 5.2 collection: [3f343.com/en/games/fable-52-playable](https://3f343.com/en/games/fable-52-playable/)
 - [简体中文说明](README.zh-CN.md)
 
-**1,348** games in the catalog as of 2026-12-08 (Asia/Shanghai), **768** with a reachable demo. The list below is a shareable starting set; the full catalog lives on the site.
+**4,018** games in the catalog as of 2026-12-18 (Asia/Shanghai), **3,291** with a listed demo link and **1,915** with public source links. The list below is a shareable starting set; the full catalog and machine-readable JSON live on https://3f343.com.
 
 ## Try these first
 
@@ -18,6 +18,15 @@ A verified public catalog of browser games built with AI. Every listed demo link
 - **[Sightline](https://sightline-brown.vercel.app/)** — walk a valley where the guards can see and hear you. An early, intentionally wireframe build. [Details](https://3f343.com/en/games/sightline-1317/) · [Source](https://github.com/willgibs/sightline)
 
 ## Recently playable
+
+### Added 2026-12-18 (morning) — 83 new games (ids 3936–4018, crossing 4,000+)
+
+- **[Eat Everything](https://3f343.com/en/games/eat-everything-3945/)** — 3D browser arcade game where you have 45 seconds to eat a city (OpenAI Codex, open source).
+- **[Mandate of Heroes](https://3f343.com/en/games/mandate-of-heroes-3941/)** — original Three.js 5v5 mythic Three Kingdoms browser MOBA co-authored with Claude (open source, via Stubhall).
+- **[Abyss Dungeon](https://3f343.com/en/games/abyss-dungeon-3936/)** — zero-asset pixel roguelike dungeon crawler in Three.js orthographic WebGL (open source, via Stubhall).
+- **[Infinite Blade Realm](https://3f343.com/en/games/infinite-blade-realm-3947/)** — browser boss fight where the boss itself is your ammo supply (GPT-6.3 Astra).
+- **[NightWire](https://3f343.com/en/games/nightwire-3944/)** — superhero citywide crisis game on Crayon.
+- Latest additions & GEO hubs: https://3f343.com/en/
 
 Added to the official catalog in early December 2026:
 
